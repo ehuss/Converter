@@ -1,0 +1,682 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+"http://www.w3.org/TR/html4/strict.dtd">
+
+<html>
+  <head>
+    <title>Eric's Converter</title>
+    <link rel="stylesheet" type="text/css" href="converter.css">
+  </head>
+  <body>
+    <h1>Converter</h1>
+    <form id="convert-form">
+    <table>
+      <tr>
+        <td>
+          <input type="text" id="mm" name="mm"> <label for="mm">mm</label>
+        </td>
+        <td>
+          <input type="text" id="inches" name="inches"> <label for="inches">inches</label>
+        </td>
+        <td>
+          <input type="text" id="feet" name="feet"> <label for="feet">feet</label>
+        </td>
+      </tr>
+    </table>
+    </form>
+    <hr>
+    <table id="fractable">
+      <tr class="header-row">
+        <th>mm</th>
+        <th>Frac "</th>
+        <th>1/64</th>
+        <th>1/32</th>
+        <th>1/16</th>
+        <th>1/8</th>
+        <th>1/4</th>
+        <th>In. Diff</th>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>0.397</td>
+        <td>0.016</td>
+        <td>1/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>0.794</td>
+        <td>0.031</td>
+        <td>2/64</td>
+        <td>1/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>1.191</td>
+        <td>0.047</td>
+        <td>3/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>1.587</td>
+        <td>0.062</td>
+        <td>4/64</td>
+        <td>2/32</td>
+        <td>1/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>1.984</td>
+        <td>0.078</td>
+        <td>5/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>2.381</td>
+        <td>0.094</td>
+        <td>6/64</td>
+        <td>3/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>2.778</td>
+        <td>0.109</td>
+        <td>7/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>3.175</td>
+        <td>0.125</td>
+        <td>8/64</td>
+        <td>4/32</td>
+        <td>2/16</td>
+        <td>1/8</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>3.572</td>
+        <td>0.141</td>
+        <td>9/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>3.969</td>
+        <td>0.156</td>
+        <td>10/64</td>
+        <td>5/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>4.366</td>
+        <td>0.172</td>
+        <td>11/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>4.762</td>
+        <td>0.188</td>
+        <td>12/64</td>
+        <td>6/32</td>
+        <td>3/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>5.159</td>
+        <td>0.203</td>
+        <td>13/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>5.556</td>
+        <td>0.219</td>
+        <td>14/64</td>
+        <td>7/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>5.953</td>
+        <td>0.234</td>
+        <td>15/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>6.350</td>
+        <td>0.250</td>
+        <td>16/64</td>
+        <td>8/32</td>
+        <td>4/16</td>
+        <td>2/8</td>
+        <td>1/4</td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>6.747</td>
+        <td>0.266</td>
+        <td>17/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>7.144</td>
+        <td>0.281</td>
+        <td>18/64</td>
+        <td>9/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>7.541</td>
+        <td>0.297</td>
+        <td>19/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>7.938</td>
+        <td>0.312</td>
+        <td>20/64</td>
+        <td>10/32</td>
+        <td>5/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>8.334</td>
+        <td>0.328</td>
+        <td>21/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>8.731</td>
+        <td>0.344</td>
+        <td>22/64</td>
+        <td>11/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>9.128</td>
+        <td>0.359</td>
+        <td>23/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>9.525</td>
+        <td>0.375</td>
+        <td>24/64</td>
+        <td>12/32</td>
+        <td>6/16</td>
+        <td>3/8</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>9.922</td>
+        <td>0.391</td>
+        <td>25/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>10.319</td>
+        <td>0.406</td>
+        <td>26/64</td>
+        <td>13/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>10.716</td>
+        <td>0.422</td>
+        <td>27/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>11.112</td>
+        <td>0.438</td>
+        <td>28/64</td>
+        <td>14/32</td>
+        <td>7/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>11.509</td>
+        <td>0.453</td>
+        <td>29/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>11.906</td>
+        <td>0.469</td>
+        <td>30/64</td>
+        <td>15/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>12.303</td>
+        <td>0.484</td>
+        <td>31/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>12.700</td>
+        <td>0.500</td>
+        <td>32/64</td>
+        <td>16/32</td>
+        <td>8/16</td>
+        <td>4/8</td>
+        <td>2/4</td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>13.097</td>
+        <td>0.516</td>
+        <td>33/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>13.494</td>
+        <td>0.531</td>
+        <td>34/64</td>
+        <td>17/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>13.891</td>
+        <td>0.547</td>
+        <td>35/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>14.287</td>
+        <td>0.562</td>
+        <td>36/64</td>
+        <td>18/32</td>
+        <td>9/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>14.684</td>
+        <td>0.578</td>
+        <td>37/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>15.081</td>
+        <td>0.594</td>
+        <td>38/64</td>
+        <td>19/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>15.478</td>
+        <td>0.609</td>
+        <td>39/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>15.875</td>
+        <td>0.625</td>
+        <td>40/64</td>
+        <td>20/32</td>
+        <td>10/16</td>
+        <td>5/8</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>16.272</td>
+        <td>0.641</td>
+        <td>41/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>16.669</td>
+        <td>0.656</td>
+        <td>42/64</td>
+        <td>21/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>17.066</td>
+        <td>0.672</td>
+        <td>43/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>17.462</td>
+        <td>0.688</td>
+        <td>44/64</td>
+        <td>22/32</td>
+        <td>11/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>17.859</td>
+        <td>0.703</td>
+        <td>45/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>18.256</td>
+        <td>0.719</td>
+        <td>46/64</td>
+        <td>23/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>18.653</td>
+        <td>0.734</td>
+        <td>47/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>19.050</td>
+        <td>0.750</td>
+        <td>48/64</td>
+        <td>24/32</td>
+        <td>12/16</td>
+        <td>6/8</td>
+        <td>3/4</td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>19.447</td>
+        <td>0.766</td>
+        <td>49/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>19.844</td>
+        <td>0.781</td>
+        <td>50/64</td>
+        <td>25/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>20.241</td>
+        <td>0.797</td>
+        <td>51/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>20.637</td>
+        <td>0.812</td>
+        <td>52/64</td>
+        <td>26/32</td>
+        <td>13/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>21.034</td>
+        <td>0.828</td>
+        <td>53/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>21.431</td>
+        <td>0.844</td>
+        <td>54/64</td>
+        <td>27/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>21.828</td>
+        <td>0.859</td>
+        <td>55/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>22.225</td>
+        <td>0.875</td>
+        <td>56/64</td>
+        <td>28/32</td>
+        <td>14/16</td>
+        <td>7/8</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>22.622</td>
+        <td>0.891</td>
+        <td>57/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>23.019</td>
+        <td>0.906</td>
+        <td>58/64</td>
+        <td>29/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>23.416</td>
+        <td>0.922</td>
+        <td>59/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>23.812</td>
+        <td>0.938</td>
+        <td>60/64</td>
+        <td>30/32</td>
+        <td>15/16</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>24.209</td>
+        <td>0.953</td>
+        <td>61/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>24.606</td>
+        <td>0.969</td>
+        <td>62/64</td>
+        <td>31/32</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-odd">
+        <td>25.003</td>
+        <td>0.984</td>
+        <td>63/64</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr class="fractable-row fractable-row-even">
+        <td>25.400</td>
+        <td>1.000</td>
+        <td>64/64</td>
+        <td>32/32</td>
+        <td>16/16</td>
+        <td>8/8</td>
+        <td>4/4</td>
+        <td></td>
+      </tr>
+    </table>
+  </body>
+  <script type="text/javascript" src="jquery.js"></script>
+  <script type="text/javascript" src="converter.js"></script>
+</html>

@@ -1,0 +1,34 @@
+body {
+	font-family: "Lucida Sans Unicode", "Lucida Grande", Sans-Serif;
+	font-size: 0.8em;
+}
+
+#fractable {
+	color:#333333;
+	border-width: 1px;
+	border-color: #999999;
+	border-collapse: collapse;
+}
+#fractable th {
+	background:#b5cfd2 url('cell-blue.jpg');
+	border-width: 1px;
+	padding: 8px;
+	border-style: solid;
+	border-color: #999999;
+}
+#fractable td {
+	border-width: 1px;
+	padding: 2px;
+	border-style: solid;
+	border-color: #999999;
+}
+.fractable-row-odd td {
+	background:#ddddc1 url('cell-odd.png');
+}
+.fractable-row-even td {
+	background:#dddddd url('cell-even.png');
+}
+.fractable-row-special td {
+    background:#fff601 url('cell-special.png');
+
+}
